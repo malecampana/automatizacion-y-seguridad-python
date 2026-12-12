@@ -1,0 +1,18 @@
+# Archivos temporales y cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno y credenciales locales
+.env
+
+# Archivos de sistema y editores
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
